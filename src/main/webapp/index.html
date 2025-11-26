@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Primer examen</title>
+</head>
+<body>
+
+  <h1 id="titulo">Mi Banco</h1>
+
+  <p>Saldo actual: <p id="saldo">0.00</p> <p id="divisa">€</p>
+
+  <h3>Escribe tu nombre</h3>
+  <input type="text" id="nombreUsuario">
+  <button id="CambiarNombre">Cambiar nombre</button>
+
+  <h3>Confirmación</h3>
+  <label><input type="checkbox" id="confirmar" checked> Confirmo que acepto las operaciones</label>
+
+  <h3>Ingresar dinero</h3>
+  <input type="number" id="cantidadIngreso" >
+  <button id="Ingresar">Ingresar</button>
+
+  <h3>Retirar dinero</h3>
+  <input type="number" id="cantidadRetiro">
+  <button id="Retirar">Retirar</button>
+
+  <h3>Invertir dinero</h3>
+  <input type="number" id="cantidadInversion">
+  <button id="Invertir">Invertir</button>
+  <ul id="listaInversion"></ul>
+
+  <h3>Cambiar divisa</h3>
+  <button id="CambiarDivisa">Cambiar divisa</button>
+
+  <h3>Registro de acciones</h3>
+  <ul id="registro"></ul>
+
+ 
+<script src="scripts.js"></script>
+</body>
+</html>
